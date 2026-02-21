@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurora Weather • Neha Nasir</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="gradient-bg"></div>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>AURORA WEATHER</h1>
+        <pre class="signature">      SEE BEFORE YOU LEAVE⚡</pre>
+        <div id="clock"></div>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Search 🌍">
+        <button id="searchBtn">Search 🔍</button>
+    </div>
+
+    <!-- CURRENT WEATHER -->
+    <div class="main-card">
+        <h2 id="cityName">Enter A City To Search 📍</h2>
+        <div class="temp-section">
+            <span id="weatherEmoji">☁️</span>
+            <h1 id="temperature">--°</h1>
+        </div>
+        <p id="description"></p>
+    </div>
+
+    <!-- DETAILS GRID -->
+  <div class="details-grid">
+
+    <div class="card">🌡 Feels Like<br><span id="feelsLike">--</span></div>
+    <div class="card">💧 Humidity<br><span id="humidity">--</span></div>
+    <div class="card">💨 Wind<br><span id="wind">--</span></div>
+    <div class="card">🌧 Precipitation<br><span id="precipitation">--</span></div>
+    <div class="card">🌅 Sunrise<br><span id="sunrise">--</span></div>
+    <div class="card">🌇 Sunset<br><span id="sunset">--</span></div>
+
+</div>
+
+    <!-- 5 DAY FORECAST -->
+    <div class="forecast">
+        <h3>📅 7-Day Outlook</h3>
+        <div class="forecast-row" id="forecastRow"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
